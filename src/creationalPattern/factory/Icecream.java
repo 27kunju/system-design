@@ -1,3 +1,5 @@
+package creationalPattern.factory;
+
 public class Icecream {
     private String flaour;
 

@@ -10,7 +10,7 @@ It defines what an object will contain (its data) and what it will be able to do
 public class FoodApp {
     public static void main(String[] args) {
         FoodOrder order1 = new FoodOrder("ORD-101", "Alice");
-        order1.addItem("Pizza", 12.99);
+        order1.addItem("creationalPattern.Builder.Pizza", 12.99);
         order1.addItem("Garlic Bread", 4.99);
         order1.addItem("Coke", 2.49);
         order1.placeOrder();

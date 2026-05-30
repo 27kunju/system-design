@@ -1,3 +1,5 @@
+package creationalPattern.Builder;
+
 import java.util.List;
 import java.util.Objects;
 
@@ -28,7 +30,7 @@ public class Pizza {
 
     @Override
     public String toString() {
-        return "Pizza{" +
+        return "creationalPattern.Builder.Pizza{" +
                 "crust='" + crust + '\'' +
                 ", size='" + size + '\'' +
                 ", sauce='" + sauce + '\'' +

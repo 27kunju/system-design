@@ -1,3 +1,5 @@
+package creationalPattern.factory;
+
 public class iceCreamMain {
     public static void main(String[] args) {
         Icecream vanillaCup = new Icecream("vanilla", "fresh fruits", false);

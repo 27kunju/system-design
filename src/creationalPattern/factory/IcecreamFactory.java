@@ -1,3 +1,5 @@
+package creationalPattern.factory;
+
 public class IcecreamFactory {
     static Icecream icecream = null;
 
